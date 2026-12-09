@@ -1,0 +1,3 @@
+-keep class com.zyvo.liquidos.** { *; }
+-dontwarn dev.rikka.**
+-dontwarn rikka.**
