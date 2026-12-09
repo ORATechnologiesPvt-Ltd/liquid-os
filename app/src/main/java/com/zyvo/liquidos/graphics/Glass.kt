@@ -6,6 +6,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -69,7 +70,7 @@ fun GlassBackground(
 fun WallpaperBlobs() {
     val p = LocalPalette.current
     val a = p.accent
-    Canvas(modifier = Modifier.matchParentSize()) {
+    Canvas(modifier = Modifier.fillMaxSize()) {
         drawCircle(
             color = a.copy(alpha = if (p.isDark) 0.22f else 0.30f),
             radius = size.minDimension * 0.42f,
